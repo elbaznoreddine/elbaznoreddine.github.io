@@ -30,6 +30,7 @@ npm run preview
 | `profile.ts` | Profile, featured work, skills, education, and languages |
 | `github.ts`, `use-repositories.ts` | GitHub pagination, filtering, request lifecycle, and caching |
 | `github.test.mjs` | Regression tests for GitHub pagination, filtering, rate limits, and demo URLs |
+| `portfolio.spec.mjs` | Mobile, CV, live GitHub data, and automatic refresh browser checks |
 | `favicon.svg`, `social-card.png`, `Noreddine_EL_BAZ_PFE.pdf` | Favicon, share image, and downloadable CV |
 | `.github/workflows/pages.yml` | GitHub Pages build and deploy workflow |
 
@@ -42,6 +43,8 @@ The app stores the last successful snapshot for up to 24 hours for startup and o
 ## Deployment
 
 In **Settings → Pages**, set the publishing source to **GitHub Actions**. The deployment workflow runs on pushes to `main` and can also be started from the Actions tab. It installs dependencies, runs the GitHub integration tests, type-checks and builds the site, then publishes `dist/`.
+
+The workflow tests the published site in Chromium. To run these checks locally, install Chromium with `npx playwright install chromium`, start `npm run preview`, then run `npm run test:browser`. Set `PORTFOLIO_URL` to test another deployment.
 
 ## Customization
 
