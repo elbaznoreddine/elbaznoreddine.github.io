@@ -11,7 +11,7 @@
     "test": "node --test github.test.mjs"
   },
   "dependencies": {
-    "framer-motion": "12.23.24",
+    "framer-motion": "15.0.2",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
