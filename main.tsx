@@ -120,19 +120,14 @@ function Projects() {
   const [hirePath, ...otherProjects] = featured
 
   return (
-    <section id="projects" className="shell page-section projects-section" aria-labelledby="projects-title">
-      <header className="section-heading">
-        <h2 id="projects-title">Selected work</h2>
-        <a className="text-link" href="#repositories">All public repositories <Icon name="arrow" /></a>
-      </header>
-
+    <section id="projects" className="shell page-section projects-section" aria-label="Selected projects">
       <article className="case-study">
         <div className="case-copy">
-          <h3>{hirePath.name}</h3>
+          <h2>{hirePath.name}</h2>
           <p className="case-role">{hirePath.role}</p>
           <p>{hirePath.summary}</p>
           <div className="case-decision">
-            <h4>Handling offline recipients</h4>
+            <h3>Handling offline recipients</h3>
             <p>We saved messages so recipients could fetch pending messages when they reconnected.</p>
           </div>
           <p className="tech-line">{hirePath.technologies.join(' · ')}</p>
@@ -158,6 +153,7 @@ function Projects() {
           </article>
         ))}
       </div>
+      <a className="text-link project-index-link" href="#repositories">Browse all public repositories <Icon name="arrow" /></a>
     </section>
   )
 }
