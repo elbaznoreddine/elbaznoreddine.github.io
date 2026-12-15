@@ -36,7 +36,7 @@ npm run preview
 
 ## GitHub synchronization
 
-The browser reads the account’s public repositories from the GitHub REST API on load, every 60 seconds while visible, and when the tab becomes visible again. It requests up to 100 repositories per page and follows pagination until complete. A successful response replaces the complete snapshot, including additions, edits, and removals. The portfolio uses the API’s language, topics, and homepage fields without extra per-repository requests. For a repository with GitHub Pages enabled and no homepage, it uses the default Pages URL.
+The browser reads the account’s public repositories from the GitHub REST API on load, every 60 seconds while visible, and when the tab becomes visible again. Use **Refresh** to check for changes immediately. Each refresh requests up to 100 repositories per page and follows pagination until complete. A successful response replaces the complete snapshot, including additions, edits, and removals. The portfolio uses the API’s language, topics, and homepage fields without extra per-repository requests. For a repository with GitHub Pages enabled and no homepage, it uses the default Pages URL.
 
 The app stores the last successful snapshot for up to 24 hours for startup and outage recovery. It labels stale results after refresh failures and respects GitHub rate-limit reset and retry headers when available. Requests are unauthenticated, so many visitors sharing an IP address can hit a shared rate limit. No frontend credentials or manual redeployment are required for repository updates.
 
