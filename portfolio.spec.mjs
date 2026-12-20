@@ -13,6 +13,9 @@ test('public site renders, downloads the CV, and fits a phone viewport', async (
 
   await page.goto(site)
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Noreddine')
+  const portrait = page.getByRole('img', { name: 'Portrait of Noreddine EL BAZ' })
+  await expect(portrait).toBeVisible()
+  await expect.poll(() => portrait.evaluate(image => image.naturalWidth)).toBeGreaterThan(0)
   await expect(page.getByRole('heading', { name: 'HirePath', exact: true }).first()).toBeVisible()
   await expect(page.locator('figcaption')).toHaveText('How HirePath delivers a message')
   await expect(page.getByRole('button', { name: 'Open navigation' })).toBeVisible()

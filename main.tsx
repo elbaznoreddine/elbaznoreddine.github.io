@@ -21,6 +21,7 @@ const paths = {
 } as const
 
 const cvUrl = '/Noreddine_EL_BAZ_PFE.pdf'
+const portraitUrl = new URL('./profile-photo.webp', import.meta.url).href
 const navigation = [
   ['projects', 'Projects'],
   ['experience', 'Background'],
@@ -85,15 +86,19 @@ function Hero() {
           <a className="button outline" href={cvUrl} download>Download CV <Icon name="download" /></a>
         </div>
       </motion.div>
-      <aside className="hero-note">
-        <p>{profile.location}</p>
-        <p>1337 School · 42 Network</p>
-        <p>Common Core completed</p>
-        <div>
-          <External className="text-link" href={profile.github}>GitHub <Icon name="external" /></External>
-          <External className="text-link" href={profile.linkedin}>LinkedIn <Icon name="external" /></External>
-        </div>
-      </aside>
+      <div className="hero-profile">
+        <img className="hero-portrait" src={portraitUrl} alt={'Portrait of ' + profile.name}
+          width={1254} height={1254} fetchPriority="high" decoding="async" />
+        <aside className="hero-note">
+          <p>{profile.location}</p>
+          <p>1337 School · 42 Network</p>
+          <p>Common Core completed</p>
+          <div>
+            <External className="text-link" href={profile.github}>GitHub <Icon name="external" /></External>
+            <External className="text-link" href={profile.linkedin}>LinkedIn <Icon name="external" /></External>
+          </div>
+        </aside>
+      </div>
     </section>
   )
 }
