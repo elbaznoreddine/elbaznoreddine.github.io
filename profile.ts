@@ -12,7 +12,7 @@ export const featured = [
     role: 'Product Owner & developer · Team project',
     summary: 'I worked on chat, connection requests, and live notifications for a recruitment and professional networking platform.',
     technologies: ['Java', 'Spring Boot', 'NestJS', 'React', 'PostgreSQL', 'MinIO'],
-    repo: 'Findoo',
+    website: 'https://findoo.tech',
   },
   {
     name: 'webserv',

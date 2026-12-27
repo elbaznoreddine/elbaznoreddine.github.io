@@ -17,6 +17,7 @@ test('public site renders, downloads the CV, and fits a phone viewport', async (
   await expect(portrait).toBeVisible()
   await expect.poll(() => portrait.evaluate(image => image.naturalWidth)).toBeGreaterThan(0)
   await expect(page.getByRole('heading', { name: 'Findoo', exact: true }).first()).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Visit Findoo website' })).toHaveAttribute('href', 'https://findoo.tech')
   await expect(page.locator('figcaption')).toHaveText('How Findoo delivers a message')
   await expect(page.getByRole('button', { name: 'Open navigation' })).toBeVisible()
   await page.getByRole('button', { name: 'Open navigation' }).click()

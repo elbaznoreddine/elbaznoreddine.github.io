@@ -136,8 +136,8 @@ function Projects() {
             <p>We saved messages so recipients could fetch pending messages when they reconnected.</p>
           </div>
           <p className="tech-line">{findoo.technologies.join(' · ')}</p>
-          <External className="text-link" href={profile.github + '/' + findoo.repo + '#noel-baz---po-developer'}>
-            Read my Findoo contribution <Icon name="external" />
+          <External className="text-link" href={findoo.website}>
+            Visit Findoo website <Icon name="external" />
           </External>
         </div>
         <MessageFlow />
