@@ -8,11 +8,11 @@ export const profile = {
 
 export const featured = [
   {
-    name: 'HirePath',
+    name: 'Findoo',
     role: 'Product Owner & developer · Team project',
     summary: 'I worked on chat, connection requests, and live notifications for a recruitment and professional networking platform.',
     technologies: ['Java', 'Spring Boot', 'NestJS', 'React', 'PostgreSQL', 'MinIO'],
-    repo: 'HirePath',
+    repo: 'Findoo',
   },
   {
     name: 'webserv',

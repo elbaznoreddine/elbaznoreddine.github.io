@@ -1,6 +1,6 @@
 # Noreddine EL BAZ · Engineering Portfolio
 
-A recruiter-facing portfolio for backend, full-stack, and DevOps PFE internship opportunities. It highlights my projects at 1337 School, my work as HirePath’s Product Owner, and my public GitHub repositories.
+A recruiter-facing portfolio for backend, full-stack, and DevOps PFE internship opportunities. It highlights my projects at 1337 School, my work as Findoo’s Product Owner, and my public GitHub repositories.
 
 [Live portfolio](https://elbaznoreddine.github.io/) · [GitHub profile](https://github.com/elbaznoreddine) · [LinkedIn](https://www.linkedin.com/in/noreddine-el-baz-189608362/)
 

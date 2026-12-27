@@ -106,7 +106,7 @@ function Hero() {
 function MessageFlow() {
   return (
     <figure className="message-flow">
-      <figcaption>How HirePath delivers a message</figcaption>
+      <figcaption>How Findoo delivers a message</figcaption>
       <ol className="flow-stages" aria-label="Message delivery flow">
         <li className="flow-step"><span>React</span><small>Messaging interface</small></li>
         <li className="flow-step flow-service"><span>Chat service</span><small>Spring Boot</small></li>
@@ -122,22 +122,22 @@ function MessageFlow() {
 }
 
 function Projects() {
-  const [hirePath, ...otherProjects] = featured
+  const [findoo, ...otherProjects] = featured
 
   return (
     <section id="projects" className="shell page-section projects-section" aria-label="Selected projects">
       <article className="case-study">
         <div className="case-copy">
-          <h2>{hirePath.name}</h2>
-          <p className="case-role">{hirePath.role}</p>
-          <p>{hirePath.summary}</p>
+          <h2>{findoo.name}</h2>
+          <p className="case-role">{findoo.role}</p>
+          <p>{findoo.summary}</p>
           <div className="case-decision">
             <h3>Handling offline recipients</h3>
             <p>We saved messages so recipients could fetch pending messages when they reconnected.</p>
           </div>
-          <p className="tech-line">{hirePath.technologies.join(' · ')}</p>
-          <External className="text-link" href={profile.github + '/' + hirePath.repo + '#noel-baz---po-developer'}>
-            Read my HirePath contribution <Icon name="external" />
+          <p className="tech-line">{findoo.technologies.join(' · ')}</p>
+          <External className="text-link" href={profile.github + '/' + findoo.repo + '#noel-baz---po-developer'}>
+            Read my Findoo contribution <Icon name="external" />
           </External>
         </div>
         <MessageFlow />
@@ -181,7 +181,7 @@ function Background() {
             </article>
             <article className="timeline-item">
               <p className="entry-date">42 Network team project</p>
-              <h4>HirePath</h4>
+              <h4>Findoo</h4>
               <p>Product Owner &amp; developer</p>
             </article>
           </div>
